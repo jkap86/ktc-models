@@ -1,0 +1,1040 @@
+{
+  "results": {
+    "2022": {
+      "mae": 777.6120994130897,
+      "bias": 183.85580333080262,
+      "rmse": 994.0407815454187,
+      "n_train": 114,
+      "n_test": 157
+    },
+    "2023": {
+      "mae": 691.4661999322543,
+      "bias": 123.55856381621317,
+      "rmse": 945.6147359586499,
+      "n_train": 271,
+      "n_test": 214
+    },
+    "2024": {
+      "mae": 643.0038556640761,
+      "bias": -154.75095150019558,
+      "rmse": 845.1686357522726,
+      "n_train": 485,
+      "n_test": 288
+    },
+    "2025": {
+      "mae": 542.5174112294171,
+      "bias": 46.14973458293322,
+      "rmse": 756.6477029228732,
+      "n_train": 773,
+      "n_test": 370
+    }
+  },
+  "xgboost_comparison": {
+    "2022": 356,
+    "2023": 350,
+    "2024": 294,
+    "2025": 221
+  },
+  "predictions": [
+    {
+      "name": "Aaron Rodgers",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 4313,
+      "actual_end_ktc": 2918,
+      "predicted_end_ktc": 4477,
+      "error": 1559,
+      "age": 39
+    },
+    {
+      "name": "Matthew Stafford",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 4531,
+      "actual_end_ktc": 2545,
+      "predicted_end_ktc": 4741,
+      "error": 2196,
+      "age": 34
+    },
+    {
+      "name": "Kirk Cousins",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 3710,
+      "actual_end_ktc": 3859,
+      "predicted_end_ktc": 4117,
+      "error": 258,
+      "age": 34
+    },
+    {
+      "name": "Zach Ertz",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 2890,
+      "actual_end_ktc": 2330,
+      "predicted_end_ktc": 2616,
+      "error": 286,
+      "age": 32
+    },
+    {
+      "name": "DeAndre Hopkins",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 3162,
+      "actual_end_ktc": 3799,
+      "predicted_end_ktc": 3390,
+      "error": -408,
+      "age": 30
+    },
+    {
+      "name": "Travis Kelce",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 5642,
+      "actual_end_ktc": 6277,
+      "predicted_end_ktc": 5069,
+      "error": -1207,
+      "age": 33
+    },
+    {
+      "name": "Keenan Allen",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 4103,
+      "actual_end_ktc": 3390,
+      "predicted_end_ktc": 3880,
+      "error": 490,
+      "age": 30
+    },
+    {
+      "name": "Jimmy Garoppolo",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 1724,
+      "actual_end_ktc": 2590,
+      "predicted_end_ktc": 1196,
+      "error": -1393,
+      "age": 31
+    },
+    {
+      "name": "Davante Adams",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 5322,
+      "actual_end_ktc": 4954,
+      "predicted_end_ktc": 4813,
+      "error": -140,
+      "age": 30
+    },
+    {
+      "name": "Brandin Cooks",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 3555,
+      "actual_end_ktc": 2227,
+      "predicted_end_ktc": 3665,
+      "error": 1438,
+      "age": 29
+    },
+    {
+      "name": "Mike Evans",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 4534,
+      "actual_end_ktc": 3426,
+      "predicted_end_ktc": 4622,
+      "error": 1196,
+      "age": 29
+    },
+    {
+      "name": "Jameis Winston",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 3239,
+      "actual_end_ktc": 1734,
+      "predicted_end_ktc": 0,
+      "error": -1734,
+      "age": 29
+    },
+    {
+      "name": "Marcus Mariota",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 2061,
+      "actual_end_ktc": 1226,
+      "predicted_end_ktc": 2395,
+      "error": 1168,
+      "age": 29
+    },
+    {
+      "name": "Tyler Lockett",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 2407,
+      "actual_end_ktc": 3074,
+      "predicted_end_ktc": 2403,
+      "error": -670,
+      "age": 30
+    },
+    {
+      "name": "Stefon Diggs",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 5724,
+      "actual_end_ktc": 5435,
+      "predicted_end_ktc": 5527,
+      "error": 92,
+      "age": 29
+    },
+    {
+      "name": "Darren Waller",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 4856,
+      "actual_end_ktc": 3667,
+      "predicted_end_ktc": 5116,
+      "error": 1449,
+      "age": 30
+    },
+    {
+      "name": "Carson Wentz",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 2294,
+      "actual_end_ktc": 1400,
+      "predicted_end_ktc": 2475,
+      "error": 1075,
+      "age": 30
+    },
+    {
+      "name": "Jared Goff",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 2531,
+      "actual_end_ktc": 3808,
+      "predicted_end_ktc": 2695,
+      "error": -1112,
+      "age": 28
+    },
+    {
+      "name": "Derrick Henry",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 4752,
+      "actual_end_ktc": 4473,
+      "predicted_end_ktc": 4405,
+      "error": -67,
+      "age": 29
+    },
+    {
+      "name": "Sterling Shepard",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 873,
+      "actual_end_ktc": 943,
+      "predicted_end_ktc": 1193,
+      "error": 249,
+      "age": 29
+    },
+    {
+      "name": "Austin Hooper",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 1975,
+      "actual_end_ktc": 1383,
+      "predicted_end_ktc": 2095,
+      "error": 712,
+      "age": 28
+    },
+    {
+      "name": "Hunter Henry",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 2395,
+      "actual_end_ktc": 1948,
+      "predicted_end_ktc": 2989,
+      "error": 1041,
+      "age": 28
+    },
+    {
+      "name": "Jacoby Brissett",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 1240,
+      "actual_end_ktc": 1232,
+      "predicted_end_ktc": 1405,
+      "error": 173,
+      "age": 29
+    },
+    {
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 2038,
+      "actual_end_ktc": 2321,
+      "predicted_end_ktc": 2322,
+      "error": 1,
+      "age": 30
+    },
+    {
+      "name": "Demarcus Robinson",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 538,
+      "actual_end_ktc": 1015,
+      "predicted_end_ktc": 816,
+      "error": -199,
+      "age": 28
+    },
+    {
+      "name": "Dak Prescott",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 5611,
+      "actual_end_ktc": 5405,
+      "predicted_end_ktc": 5393,
+      "error": -11,
+      "age": 29
+    },
+    {
+      "name": "Tyreek Hill",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 4932,
+      "actual_end_ktc": 5809,
+      "predicted_end_ktc": 4601,
+      "error": -1207,
+      "age": 28
+    },
+    {
+      "name": "Mitchell Trubisky",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 1902,
+      "actual_end_ktc": 828,
+      "predicted_end_ktc": 1404,
+      "error": 576,
+      "age": 28
+    },
+    {
+      "name": "Joe Mixon",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 5319,
+      "actual_end_ktc": 4533,
+      "predicted_end_ktc": 4968,
+      "error": 435,
+      "age": 26
+    },
+    {
+      "name": "David Njoku",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 2985,
+      "actual_end_ktc": 4099,
+      "predicted_end_ktc": 2982,
+      "error": -1116,
+      "age": 26
+    },
+    {
+      "name": "Christian McCaffrey",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 6079,
+      "actual_end_ktc": 5976,
+      "predicted_end_ktc": 6304,
+      "error": 328,
+      "age": 26
+    },
+    {
+      "name": "Alvin Kamara",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 4859,
+      "actual_end_ktc": 3740,
+      "predicted_end_ktc": 5127,
+      "error": 1387,
+      "age": 27
+    },
+    {
+      "name": "Chris Godwin",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 4591,
+      "actual_end_ktc": 4689,
+      "predicted_end_ktc": 4697,
+      "error": 8,
+      "age": 26
+    },
+    {
+      "name": "Cooper Kupp",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 6111,
+      "actual_end_ktc": 4969,
+      "predicted_end_ktc": 4908,
+      "error": -60,
+      "age": 29
+    },
+    {
+      "name": "JuJu Smith-Schuster",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 3929,
+      "actual_end_ktc": 3226,
+      "predicted_end_ktc": 4094,
+      "error": 868,
+      "age": 26
+    },
+    {
+      "name": "Patrick Mahomes",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 9462,
+      "actual_end_ktc": 9993,
+      "predicted_end_ktc": 9780,
+      "error": -212,
+      "age": 27
+    },
+    {
+      "name": "Evan Engram",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 1937,
+      "actual_end_ktc": 3179,
+      "predicted_end_ktc": 2348,
+      "error": -830,
+      "age": 28
+    },
+    {
+      "name": "Zay Jones",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 1354,
+      "actual_end_ktc": 2566,
+      "predicted_end_ktc": 1270,
+      "error": -1295,
+      "age": 26
+    },
+    {
+      "name": "Curtis Samuel",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 1372,
+      "actual_end_ktc": 2520,
+      "predicted_end_ktc": 1608,
+      "error": -911,
+      "age": 26
+    },
+    {
+      "name": "Kareem Hunt",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 3180,
+      "actual_end_ktc": 2473,
+      "predicted_end_ktc": 3389,
+      "error": 916,
+      "age": 27
+    },
+    {
+      "name": "James Conner",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 3730,
+      "actual_end_ktc": 3092,
+      "predicted_end_ktc": 4530,
+      "error": 1438,
+      "age": 27
+    },
+    {
+      "name": "Jonnu Smith",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 1643,
+      "actual_end_ktc": 1175,
+      "predicted_end_ktc": 1649,
+      "error": 474,
+      "age": 27
+    },
+    {
+      "name": "Samaje Perine",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 830,
+      "actual_end_ktc": 1614,
+      "predicted_end_ktc": 1849,
+      "error": 234,
+      "age": 27
+    },
+    {
+      "name": "Josh Reynolds",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 757,
+      "actual_end_ktc": 1080,
+      "predicted_end_ktc": 1364,
+      "error": 283,
+      "age": 27
+    },
+    {
+      "name": "Aaron Jones",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 4615,
+      "actual_end_ktc": 3717,
+      "predicted_end_ktc": 4911,
+      "error": 1194,
+      "age": 28
+    },
+    {
+      "name": "George Kittle",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 5395,
+      "actual_end_ktc": 5120,
+      "predicted_end_ktc": 5326,
+      "error": 206,
+      "age": 29
+    },
+    {
+      "name": "Tim Patrick",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 1406,
+      "actual_end_ktc": 925,
+      "predicted_end_ktc": 2091,
+      "error": 1165,
+      "age": 29
+    },
+    {
+      "name": "Taysom Hill",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 895,
+      "actual_end_ktc": 1731,
+      "predicted_end_ktc": 1106,
+      "error": -625,
+      "age": 32
+    },
+    {
+      "name": "Kendrick Bourne",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 1240,
+      "actual_end_ktc": 1047,
+      "predicted_end_ktc": 2162,
+      "error": 1114,
+      "age": 27
+    },
+    {
+      "name": "Saquon Barkley",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 5192,
+      "actual_end_ktc": 5692,
+      "predicted_end_ktc": 3711,
+      "error": -1980,
+      "age": 25
+    },
+    {
+      "name": "Lamar Jackson",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 7924,
+      "actual_end_ktc": 7064,
+      "predicted_end_ktc": 8423,
+      "error": 1359,
+      "age": 26
+    },
+    {
+      "name": "Baker Mayfield",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 3024,
+      "actual_end_ktc": 1658,
+      "predicted_end_ktc": 2630,
+      "error": 972,
+      "age": 27
+    },
+    {
+      "name": "Sam Darnold",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 880,
+      "actual_end_ktc": 1382,
+      "predicted_end_ktc": 727,
+      "error": -655,
+      "age": 25
+    },
+    {
+      "name": "Christian Kirk",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 3512,
+      "actual_end_ktc": 4117,
+      "predicted_end_ktc": 4073,
+      "error": -43,
+      "age": 26
+    },
+    {
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 349,
+      "actual_end_ktc": 89,
+      "predicted_end_ktc": 2287,
+      "error": 2197,
+      "age": 26
+    },
+    {
+      "name": "Hayden Hurst",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 1285,
+      "actual_end_ktc": 1425,
+      "predicted_end_ktc": 1761,
+      "error": 335,
+      "age": 28
+    },
+    {
+      "name": "Calvin Ridley",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 2656,
+      "actual_end_ktc": 3522,
+      "predicted_end_ktc": 2576,
+      "error": -945,
+      "age": 28
+    },
+    {
+      "name": "DJ Moore",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 4961,
+      "actual_end_ktc": 4315,
+      "predicted_end_ktc": 5004,
+      "error": 689,
+      "age": 25
+    },
+    {
+      "name": "Josh Allen",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 9998,
+      "actual_end_ktc": 9997,
+      "predicted_end_ktc": 9999,
+      "error": 2,
+      "age": 26
+    },
+    {
+      "name": "Nick Chubb",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 4771,
+      "actual_end_ktc": 4766,
+      "predicted_end_ktc": 5144,
+      "error": 378,
+      "age": 27
+    },
+    {
+      "name": "Mike Gesicki",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 2852,
+      "actual_end_ktc": 2339,
+      "predicted_end_ktc": 2849,
+      "error": 510,
+      "age": 27
+    },
+    {
+      "name": "Dalton Schultz",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 4405,
+      "actual_end_ktc": 4133,
+      "predicted_end_ktc": 5094,
+      "error": 961,
+      "age": 26
+    },
+    {
+      "name": "Will Dissly",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 757,
+      "actual_end_ktc": 1457,
+      "predicted_end_ktc": 2195,
+      "error": 738,
+      "age": 26
+    },
+    {
+      "name": "Mark Andrews",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 7067,
+      "actual_end_ktc": 6390,
+      "predicted_end_ktc": 6913,
+      "error": 523,
+      "age": 27
+    },
+    {
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 4172,
+      "actual_end_ktc": 5087,
+      "predicted_end_ktc": 4772,
+      "error": -314,
+      "age": 28
+    },
+    {
+      "name": "Courtland Sutton",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 4697,
+      "actual_end_ktc": 3172,
+      "predicted_end_ktc": 2479,
+      "error": -692,
+      "age": 27
+    },
+    {
+      "name": "T.J. Hockenson",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 5060,
+      "actual_end_ktc": 5638,
+      "predicted_end_ktc": 5414,
+      "error": -223,
+      "age": 25
+    },
+    {
+      "name": "DK Metcalf",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 5087,
+      "actual_end_ktc": 5448,
+      "predicted_end_ktc": 4973,
+      "error": -474,
+      "age": 25
+    },
+    {
+      "name": "Kyler Murray",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 7290,
+      "actual_end_ktc": 5722,
+      "predicted_end_ktc": 7619,
+      "error": 1897,
+      "age": 25
+    },
+    {
+      "name": "Josh Jacobs",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 3390,
+      "actual_end_ktc": 5085,
+      "predicted_end_ktc": 4037,
+      "error": -1047,
+      "age": 24
+    },
+    {
+      "name": "Drew Lock",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 1003,
+      "actual_end_ktc": 533,
+      "predicted_end_ktc": 614,
+      "error": 81,
+      "age": 26
+    },
+    {
+      "name": "Noah Fant",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 2985,
+      "actual_end_ktc": 2986,
+      "predicted_end_ktc": 3085,
+      "error": 99,
+      "age": 25
+    },
+    {
+      "name": "A.J. Brown",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 5601,
+      "actual_end_ktc": 6545,
+      "predicted_end_ktc": 5809,
+      "error": -735,
+      "age": 25
+    },
+    {
+      "name": "Daniel Jones",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 2401,
+      "actual_end_ktc": 3824,
+      "predicted_end_ktc": 2476,
+      "error": -1347,
+      "age": 25
+    },
+    {
+      "name": "Deebo Samuel",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 5435,
+      "actual_end_ktc": 4789,
+      "predicted_end_ktc": 4096,
+      "error": -692,
+      "age": 27
+    },
+    {
+      "name": "David Montgomery",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 3746,
+      "actual_end_ktc": 3381,
+      "predicted_end_ktc": 4384,
+      "error": 1003,
+      "age": 25
+    },
+    {
+      "name": "Dawson Knox",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 3649,
+      "actual_end_ktc": 3461,
+      "predicted_end_ktc": 3496,
+      "error": 35,
+      "age": 26
+    },
+    {
+      "name": "Mecole Hardman",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 1782,
+      "actual_end_ktc": 2074,
+      "predicted_end_ktc": 2215,
+      "error": 141,
+      "age": 24
+    },
+    {
+      "name": "Terry McLaurin",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 4545,
+      "actual_end_ktc": 4380,
+      "predicted_end_ktc": 4432,
+      "error": 52,
+      "age": 27
+    },
+    {
+      "name": "Jakobi Meyers",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 2302,
+      "actual_end_ktc": 2956,
+      "predicted_end_ktc": 4292,
+      "error": 1336,
+      "age": 26
+    },
+    {
+      "name": "Hunter Renfrow",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 3607,
+      "actual_end_ktc": 2282,
+      "predicted_end_ktc": 3065,
+      "error": 783,
+      "age": 27
+    },
+    {
+      "name": "Tony Pollard",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 3591,
+      "actual_end_ktc": 4808,
+      "predicted_end_ktc": 4277,
+      "error": -530,
+      "age": 25
+    },
+    {
+      "name": "Foster Moreau",
+      "position": "TE",
+      "year": 2022,
+      "start_ktc": 1420,
+      "actual_end_ktc": 1963,
+      "predicted_end_ktc": 1077,
+      "error": -885,
+      "age": 25
+    },
+    {
+      "name": "Alexander Mattison",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 2681,
+      "actual_end_ktc": 2649,
+      "predicted_end_ktc": 3385,
+      "error": 736,
+      "age": 24
+    },
+    {
+      "name": "Justice Hill",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 612,
+      "actual_end_ktc": 698,
+      "predicted_end_ktc": 590,
+      "error": -108,
+      "age": 25
+    },
+    {
+      "name": "Gardner Minshew",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 1010,
+      "actual_end_ktc": 1186,
+      "predicted_end_ktc": 1709,
+      "error": 523,
+      "age": 26
+    },
+    {
+      "name": "Travis Homer",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 834,
+      "actual_end_ktc": 928,
+      "predicted_end_ktc": 1074,
+      "error": 146,
+      "age": 24
+    },
+    {
+      "name": "Ty Johnson",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 462,
+      "actual_end_ktc": 708,
+      "predicted_end_ktc": 1278,
+      "error": 570,
+      "age": 25
+    },
+    {
+      "name": "Devin Singletary",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 2516,
+      "actual_end_ktc": 2845,
+      "predicted_end_ktc": 2993,
+      "error": 147,
+      "age": 25
+    },
+    {
+      "name": "Trayveon Williams",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 488,
+      "actual_end_ktc": 454,
+      "predicted_end_ktc": 479,
+      "error": 24,
+      "age": 24
+    },
+    {
+      "name": "Darius Slayton",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 900,
+      "actual_end_ktc": 2250,
+      "predicted_end_ktc": 1314,
+      "error": -935,
+      "age": 26
+    },
+    {
+      "name": "Miles Sanders",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 2791,
+      "actual_end_ktc": 4076,
+      "predicted_end_ktc": 3317,
+      "error": -758,
+      "age": 25
+    },
+    {
+      "name": "Olamide Zaccheaus",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 819,
+      "actual_end_ktc": 914,
+      "predicted_end_ktc": 1555,
+      "error": 640,
+      "age": 25
+    },
+    {
+      "name": "Tua Tagovailoa",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 4370,
+      "actual_end_ktc": 5767,
+      "predicted_end_ktc": 4239,
+      "error": -1527,
+      "age": 24
+    },
+    {
+      "name": "Joe Burrow",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 7524,
+      "actual_end_ktc": 8251,
+      "predicted_end_ktc": 7966,
+      "error": -284,
+      "age": 26
+    },
+    {
+      "name": "Jerry Jeudy",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 4423,
+      "actual_end_ktc": 4457,
+      "predicted_end_ktc": 4033,
+      "error": -423,
+      "age": 23
+    },
+    {
+      "name": "CeeDee Lamb",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 6443,
+      "actual_end_ktc": 6489,
+      "predicted_end_ktc": 6285,
+      "error": -203,
+      "age": 23
+    },
+    {
+      "name": "D'Andre Swift",
+      "position": "RB",
+      "year": 2022,
+      "start_ktc": 6374,
+      "actual_end_ktc": 4926,
+      "predicted_end_ktc": 6535,
+      "error": 1609,
+      "age": 24
+    },
+    {
+      "name": "Justin Jefferson",
+      "position": "WR",
+      "year": 2022,
+      "start_ktc": 9490,
+      "actual_end_ktc": 9757,
+      "predicted_end_ktc": 9357,
+      "error": -399,
+      "age": 23
+    },
+    {
+      "name": "Justin Herbert",
+      "position": "QB",
+      "year": 2022,
+      "start_ktc": 9988,
+      "actual_end_ktc": 8039,
+      "predicted_end_ktc": 9999,
+      "error": 1960,
+      "age": 24
+    }
+  ]
+}

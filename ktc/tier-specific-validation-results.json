@@ -1,0 +1,237 @@
+{
+  "2022": {
+    "elite": {
+      "tier": "elite",
+      "n_train": 5,
+      "n_train_augmented": 55,
+      "n_test": 7,
+      "mae_ktc": 995.8348193975991,
+      "signed_error": -590.8674192478239,
+      "r2_score": 0.23048270460280373
+    },
+    "tier1": {
+      "tier": "tier1",
+      "n_train": 30,
+      "n_train_augmented": 30,
+      "n_test": 11,
+      "mae_ktc": 623.2203976749207,
+      "signed_error": 22.85208466729314,
+      "r2_score": 0.7081271054871584
+    },
+    "tier2": {
+      "tier": "tier2",
+      "n_train": 32,
+      "n_train_augmented": 32,
+      "n_test": 58,
+      "mae_ktc": 634.5231534628632,
+      "signed_error": -55.61241261000681,
+      "r2_score": 0.4636188020418567
+    },
+    "mid": {
+      "tier": "mid",
+      "n_train": 41,
+      "n_train_augmented": 41,
+      "n_test": 62,
+      "mae_ktc": 515.7289076137523,
+      "signed_error": 10.583753633655936,
+      "r2_score": 0.5635005920470992
+    },
+    "low": {
+      "tier": "low",
+      "n_train": 46,
+      "n_train_augmented": 46,
+      "n_test": 80,
+      "mae_ktc": 440.46342433264863,
+      "signed_error": -11.696698020638843,
+      "r2_score": 0.5057611889719588
+    }
+  },
+  "2023": {
+    "elite": {
+      "tier": "elite",
+      "n_train": 12,
+      "n_train_augmented": 60,
+      "n_test": 7,
+      "mae_ktc": 1249.5161583215709,
+      "signed_error": -1249.5161583215709,
+      "r2_score": -1.7647159724040913
+    },
+    "tier1": {
+      "tier": "tier1",
+      "n_train": 41,
+      "n_train_augmented": 41,
+      "n_test": 20,
+      "mae_ktc": 488.18762194924545,
+      "signed_error": -118.45659467773017,
+      "r2_score": 0.5438868289069654
+    },
+    "tier2": {
+      "tier": "tier2",
+      "n_train": 90,
+      "n_train_augmented": 90,
+      "n_test": 47,
+      "mae_ktc": 507.5729386190193,
+      "signed_error": 57.88406769202674,
+      "r2_score": 0.7132088731327839
+    },
+    "mid": {
+      "tier": "mid",
+      "n_train": 103,
+      "n_train_augmented": 103,
+      "n_test": 86,
+      "mae_ktc": 453.03644213382614,
+      "signed_error": 14.395591989196689,
+      "r2_score": 0.7166525596797428
+    },
+    "low": {
+      "tier": "low",
+      "n_train": 126,
+      "n_train_augmented": 126,
+      "n_test": 125,
+      "mae_ktc": 312.8785300038057,
+      "signed_error": -94.09716766526782,
+      "r2_score": 0.6954461686501016
+    }
+  },
+  "2024": {
+    "elite": {
+      "tier": "elite",
+      "n_train": 19,
+      "n_train_augmented": 57,
+      "n_test": 14,
+      "mae_ktc": 856.9807899665842,
+      "signed_error": 306.8246215417873,
+      "r2_score": 0.49969406902823266
+    },
+    "tier1": {
+      "tier": "tier1",
+      "n_train": 61,
+      "n_train_augmented": 61,
+      "n_test": 18,
+      "mae_ktc": 879.7359506400109,
+      "signed_error": -24.029859338316,
+      "r2_score": 0.5423710225575451
+    },
+    "tier2": {
+      "tier": "tier2",
+      "n_train": 137,
+      "n_train_augmented": 137,
+      "n_test": 47,
+      "mae_ktc": 434.9263589868373,
+      "signed_error": 29.55718106878288,
+      "r2_score": 0.7697347675638694
+    },
+    "mid": {
+      "tier": "mid",
+      "n_train": 189,
+      "n_train_augmented": 189,
+      "n_test": 116,
+      "mae_ktc": 395.5821601078846,
+      "signed_error": -25.996925347179175,
+      "r2_score": 0.6810438463129156
+    },
+    "low": {
+      "tier": "low",
+      "n_train": 251,
+      "n_train_augmented": 251,
+      "n_test": 177,
+      "mae_ktc": 210.62404933438654,
+      "signed_error": 33.246777217606855,
+      "r2_score": 0.7941483880033994
+    }
+  },
+  "2025": {
+    "elite": {
+      "tier": "elite",
+      "n_train": 33,
+      "n_train_augmented": 99,
+      "n_test": 11,
+      "mae_ktc": 546.3760734567503,
+      "signed_error": -439.0827513718337,
+      "r2_score": 0.4974671163327975
+    },
+    "tier1": {
+      "tier": "tier1",
+      "n_train": 79,
+      "n_train_augmented": 79,
+      "n_test": 23,
+      "mae_ktc": 579.2671835212252,
+      "signed_error": -154.5805814625681,
+      "r2_score": 0.7357190709721708
+    },
+    "tier2": {
+      "tier": "tier2",
+      "n_train": 184,
+      "n_train_augmented": 184,
+      "n_test": 52,
+      "mae_ktc": 333.27980223541573,
+      "signed_error": -130.19314675652637,
+      "r2_score": 0.8232351060978482
+    },
+    "mid": {
+      "tier": "mid",
+      "n_train": 305,
+      "n_train_augmented": 305,
+      "n_test": 144,
+      "mae_ktc": 264.1777974759352,
+      "signed_error": -67.63388903332884,
+      "r2_score": 0.7835201147857154
+    },
+    "low": {
+      "tier": "low",
+      "n_train": 428,
+      "n_train_augmented": 428,
+      "n_test": 223,
+      "mae_ktc": 175.1521438653034,
+      "signed_error": -7.8918445164769375,
+      "r2_score": 0.8302777733587929
+    }
+  },
+  "2026": {
+    "elite": {
+      "tier": "elite",
+      "n_train": 44,
+      "n_train_augmented": 132,
+      "n_test": 0,
+      "mae_ktc": null,
+      "signed_error": null,
+      "r2_score": null
+    },
+    "tier1": {
+      "tier": "tier1",
+      "n_train": 102,
+      "n_train_augmented": 102,
+      "n_test": 0,
+      "mae_ktc": null,
+      "signed_error": null,
+      "r2_score": null
+    },
+    "tier2": {
+      "tier": "tier2",
+      "n_train": 236,
+      "n_train_augmented": 236,
+      "n_test": 0,
+      "mae_ktc": null,
+      "signed_error": null,
+      "r2_score": null
+    },
+    "mid": {
+      "tier": "mid",
+      "n_train": 449,
+      "n_train_augmented": 449,
+      "n_test": 0,
+      "mae_ktc": null,
+      "signed_error": null,
+      "r2_score": null
+    },
+    "low": {
+      "tier": "low",
+      "n_train": 651,
+      "n_train_augmented": 651,
+      "n_test": 0,
+      "mae_ktc": null,
+      "signed_error": null,
+      "r2_score": null
+    }
+  }
+}

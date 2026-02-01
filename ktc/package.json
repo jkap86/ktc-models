@@ -1,0 +1,26 @@
+{
+  "name": "ktc-prediction-model",
+  "version": "1.0.0",
+  "description": "KTC (Keep Trade Cut) value prediction model for fantasy football",
+  "type": "module",
+  "scripts": {
+    "fetch-data": "npx tsx data/fetch-training-data.ts",
+    "train": "npx tsx train.ts",
+    "validate": "npx tsx validate.ts",
+    "predict": "npx tsx predictor.ts"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0",
+    "pg": "^8.11.0",
+    "puppeteer": "^24.36.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.10.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
